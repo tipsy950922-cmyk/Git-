@@ -9,6 +9,6 @@ def days_of_supply(bag_kg: float, daily_g: float) -> float:
 def discounted_price(price: float, rate: float) -> float:
     if price < 0 or not (0 <= rate <= 100):
         raise ValueError("價格或折扣超出範圍")
-    return round(price * (1 - rate / 100), 1)
+    return round(price * (1 + rate / 100), 1)
 
 # improved error handling ready
